@@ -30,12 +30,12 @@
 		<h2>📖 Github Stats</h2>
 		<div>
 			<a href="#st1">
-				<img id="st1" src="https://github-readme-stats.vercel.app/api?username=KlartNET&include_all_commits=true&count_private=true&hide=issues&show_icons=true&rank_icon=github&hide_border=true&title_color=fff&text_color=fff&icon_color=fff&bg_color=30,e96443,904e95"/>
+				<img id="st1" src="https://github-stats-extended.vercel.app/api?username=KlartNET&include_all_commits=true&count_private=true&hide=issues&rank_icon=github&hide_border=true&title_color=fff&text_color=fff&icon_color=fff&bg_color=30,e96443,904e95"/>
 			</a>
 		</div>
 		<div>
 			<a href="#st2">
-				<img id="st2" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KlartNET&include_all_commits=true&count_private=true&hide=issues&show_icons=true&rank_icon=github&title_color=fff&text_color=fff&icon_color=fff&bg_color=30,e96443,904e95"/>
+				<img id="st2" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KlartNET&include_all_commits=true&count_private=true&hide_border=true&title_color=fff&text_color=fff&icon_color=fff&bg_color=30,e96443,904e95"/>
 			</a>
 		</div>
 		<!--div>
