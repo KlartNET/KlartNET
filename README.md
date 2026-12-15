@@ -8,10 +8,23 @@
 		<h1>Hello, KlartNET! ✨</h1>
 		<h3>A hobbyist developer who writes code that works sometimes or not. 👨‍💻</h3>
 		<ul align="left">
-			<li>🌱 I’m currently learning <code>TypeScript</code>, <code>Java/Kotlin</code>, <code>Go</code>, <code>C/++/#</code>, <code>Rust</code>, and <code>Dart</code>.</li>
 			<li>🤓 I like to mod things, make some useless libraries or software.</li>
 			<li>🛠 I maintain strict regularity and abstraction in important projects.</li>
 		</ul>
+	</div>
+	<h2>🧰 Tech stack</h2>
+	<div align="center">
+		<b>Using</b>
+		<br/>
+		<img src="https://skillicons.dev/icons?i=rust,go,ts,js"/>
+		<br/><br/>
+		<b>Learning</b>
+		<br/>
+		<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,dart"/>
+		<br/><br/>
+		<b>Frameworks & Platforms</b>
+		<br/>
+		<img src="https://skillicons.dev/icons?i=react,workers,discord"/>
 	</div>
 	<div>
 		<h2>📖 Github Stats</h2>
@@ -22,7 +35,7 @@
 		</div>
 		<div>
 			<a href="#st2">
-				<img id="st2" src="https://github-readme-stats.vercel.app/api/wakatime?username=KlartNET&hide_border=true&title_color=fff&text_color=fff&bg_color=30,e96443,904e95"/>
+				<img id="st2" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KlartNET&include_all_commits=true&count_private=true&hide=issues&show_icons=true&rank_icon=github&title_color=fff&text_color=fff&icon_color=fff&bg_color=30,e96443,904e95"/>
 			</a>
 		</div>
 		<!--div>
