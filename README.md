@@ -16,13 +16,11 @@
 	<div align="center">
 		<b>Using</b>
 		<br/>
-		<img src="https://skillicons.dev/icons?i=rust,go,ts,js,html,css,py"/>
+		<img src="https://skillicons.dev/icons?i=rust,go,ts,py"/>
 		<br/>
-		<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,astro,tauri,webpack,vite,gradle"/>
+		<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,astro,tauri"/>
 		<br/>
-		<img src="https://skillicons.dev/icons?i=windows,arch,git,vscode,vim"/>
-		<br/>
-		<img src="https://skillicons.dev/icons?i=aws,gcp,workers,discord"/>
+		<img src="https://skillicons.dev/icons?i=git,aws,gcp,workers"/>
 		<br/><br/>
 		<b>Learning</b>
 		<br/>
