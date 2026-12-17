@@ -22,7 +22,7 @@
 		<br/>
 		<img src="https://skillicons.dev/icons?i=git,aws,gcp,workers"/>
 		<br/><br/>
-		<b>Learning</b>
+		<b>Next up</b>
 		<br/>
 		<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,dart"/>
 		<br/>
