@@ -19,8 +19,6 @@
 		<img src="https://skillicons.dev/icons?i=rust,go,ts,py"/>
 		<br/>
 		<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,astro,tauri"/>
-		<br/>
-		<img src="https://skillicons.dev/icons?i=git,aws,gcp,workers"/>
 		<!--br/><br/>
 		<b>Next up</b>
 		<br/>
