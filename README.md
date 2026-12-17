@@ -21,12 +21,12 @@
 		<img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,astro,tauri"/>
 		<br/>
 		<img src="https://skillicons.dev/icons?i=git,aws,gcp,workers"/>
-		<br/><br/>
+		<!--br/><br/>
 		<b>Next up</b>
 		<br/>
 		<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,dart"/>
 		<br/>
-		<img src="https://skillicons.dev/icons?i=blender,unity,unreal"/>
+		<img src="https://skillicons.dev/icons?i=blender,unity,unreal"/-->
 	</div>
 	<div>
 		<h2>📖 Github Stats</h2>
